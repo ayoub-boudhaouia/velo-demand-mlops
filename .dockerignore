@@ -1,0 +1,10 @@
+venv/
+mlruns/
+mlflow.db
+__pycache__/
+.git/
+.github/
+api/model/
+notebooks/
+docs/
+k8s/
